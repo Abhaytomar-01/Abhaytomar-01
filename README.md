@@ -34,7 +34,7 @@ A command-line expense tracking application built using C. Currently under devel
 ### Connect With Me
 
 - GitHub: [@Abhaytomar-01](https://github.com/Abhaytomar-01)
-- LinkedIn: [My LinkedIn Profile]([https://www.linkedin.com/](https://www.linkedin.com/in/abhay-tomar-995728421/))
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/abhay-tomar-995728421/)
 
 ---
 
